@@ -1,0 +1,11 @@
+quadratic_equations = input("Enter your quadratic_equation: ")
+quadratic_equations = quadratic_equations.replace(" ", "").split("+")
+a = int(quadratic_equations[0].replace("x^2", "").replace("(", "").replace(")", ""))
+b = int(quadratic_equations[1].replace("x", "").replace("(", "").replace(")", ""))
+c = int(quadratic_equations[2].replace("=0", "").replace("(", "").replace(")", ""))
+print(quadratic_equations)
+print(a, b, c)
+
+x1 = (-b + ((b**2 - 4*a*c) ** 0.5)) / (2*a)
+x2 = (-b - ((b**2 - 4*a*c) ** 0.5)) / (2*a)
+print(int(x1), int(x2))
